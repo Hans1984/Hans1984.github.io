@@ -3,7 +3,13 @@
   const colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
   const isDark = () => document.documentElement.dataset.theme
     ? document.documentElement.dataset.theme === 'dark' : colorScheme.matches;
-  const updateToggle = () => toggle.setAttribute('aria-label', `Switch to ${isDark() ? 'light' : 'dark'} theme`);
+  const updateToggle = () => {
+    const dark = isDark();
+    toggle.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} theme`);
+    toggle.classList.toggle('show-sun', dark);
+    document.querySelector('meta[name="theme-color"]').content =
+      getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+  };
   if (toggle) {
     toggle.hidden = false;
     updateToggle();
