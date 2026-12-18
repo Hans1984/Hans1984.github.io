@@ -7,6 +7,8 @@ main:
     page: https://lzy021205.github.io/FocalGS/
     doi: https://doi.org/10.1145/3829340.3842186
     image: ./assets/img/teaser_focalgs.webp
+    image_width: 1600
+    image_height: 431
     year: 2026
     topic: rendering
     selected: true
@@ -19,6 +21,8 @@ main:
     dataset: https://huggingface.co/datasets/LeeXiangNO1/DyNativeGaussian_sequence
     doi: https://doi.org/10.1145/3767308.3835091
     image: ./assets/img/teaser_dygs_dataset.webp
+    image_width: 1600
+    image_height: 538
     year: 2026
     topic: rendering
     selected: true
@@ -30,6 +34,8 @@ main:
     page: null
     doi: https://doi.org/10.1145/3767308.3835394
     image: ./assets/img/teaser_adsec.webp
+    image_width: 1347
+    image_height: 603
     year: 2026
     topic: imaging
     selected: true
@@ -40,6 +46,8 @@ main:
     pdf: https://arxiv.org/html/2608.30184v1
     page: https://wujh2001.github.io/ATGS/
     image: ./assets/img/teaser_atgs.png
+    image_width: 1372
+    image_height: 540
     year: 2026
     topic: rendering
     selected: true
@@ -50,6 +58,8 @@ main:
     pdf: https://arxiv.org/pdf/2604.13746
     page: https://github.com/liangjie1999/ClipGStream
     image: ./assets/img/teaser_clipGStream_small.png
+    image_width: 1562
+    image_height: 840
     year: 2026
     topic: rendering
     selected: true
@@ -70,6 +80,8 @@ main:
     pdf: https://lediff.mpi-inf.mpg.de/resource/LEDiff_Latent_Exposure_Diffusion_for_HDR_Generation.pdf
     page: https://lediff.mpi-inf.mpg.de/
     image: ./assets/img/teaser_lediff.png
+    image_width: 1585
+    image_height: 760
     year: 2025
     topic: imaging
     selected: true
@@ -80,6 +92,8 @@ main:
     pdf: https://cinegs.mpi-inf.mpg.de/resource/PG2024_CRC.pdf
     page: https://cinegs.mpi-inf.mpg.de/
     image: ./assets/img/Teaser_v05_1.png
+    image_width: 2176
+    image_height: 899
     year: 2024
     topic: rendering
     selected: true
@@ -90,6 +104,8 @@ main:
     pdf: https://taf.mpi-inf.mpg.de/resource/An%20Implicit%20Neural%20Representation%20for%20the%20Image%20Stack:%20Depth,%20All%20in%20Focus,%20and%20High%20Dynamic%20Range.pdf
     page: https://taf.mpi-inf.mpg.de/
     image: ./assets/img/taf_teaser.png
+    image_width: 2712
+    image_height: 1650
     year: 2023
     topic: imaging
     selected: true
@@ -110,6 +126,8 @@ main:
     pdf: https://glowgan.mpi-inf.mpg.de/resource/glowgan.pdf
     page: https://glowgan.mpi-inf.mpg.de/
     image: ./assets/img/glowgan_teaser.png
+    image_width: 1532
+    image_height: 1018
     year: 2023
     topic: imaging
     selected: true
@@ -130,6 +148,8 @@ main:
     pdf: https://self-supervisedtmo.mpi-inf.mpg.de/resource/Learning%20a%20self-supervised%20tone%20mapping%20operator%20via%20feature%20contrast%20masking%20loss.pdf
     page: https://self-supervisedtmo.mpi-inf.mpg.de/
     image: ./assets/img/eg22_teaser.jpeg
+    image_width: 667
+    image_height: 417
     year: 2022
     topic: imaging
     selected: true

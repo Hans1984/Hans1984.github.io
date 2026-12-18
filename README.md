@@ -16,8 +16,10 @@ bundle exec jekyll serve
 ## 内容维护
 
 - `_config.yml`：姓名、邮箱、Scholar、GitHub、CV、头像、站点地址和访客计数器。
-- `index.md`：个人介绍、教育和研究经历。
-- `_data/publications.yml`：所有论文；`selected: true` 的论文显示在首页。当前精选为 10 篇一作或通讯作者论文，其余 4 篇保留在数据中。`year` 为年份，`topic` 保留研究方向分类（`rendering` 或 `imaging`），精选列表直接展示，不设置额外筛选。共同一作使用 `*`，通讯作者保留 `✉️` 标记。论文标题为纯文字。页面链接统一为 **Paper / Project Page**，分别来自 `pdf` / `page`；为空时不生成链接。`pdf` 也可填写 arXiv HTML 或出版社论文页面。`doi` 和 `dataset` 仅保留为元数据，不单独显示。
+- `index.md` 包含个人介绍、教育和研究经历。在桌面端，姓名、画作和个人链接在左侧，右侧是简介与近况。论文与学术服务使用整页宽度。平板和手机采用横幅和单栏布局。
+- `_data/publications.yml`：所有论文。`selected: true` 的论文显示在首页。当前精选为 10 篇一作或通讯作者论文，其余 4 篇保留在数据中。按 `year` 倒序排列，同一年份放在一起。共同一作使用 `*`，通讯作者保留 `✉️` 标记。论文标题为纯文字。页面链接统一为 **Paper / Project Page**，分别来自 `pdf` / `page`；为空时不生成链接。`pdf` 也可填写 arXiv HTML 或出版社论文页面。`doi` 和 `dataset` 仅保留为元数据，不单独显示。
+- 在 `image_width` 和 `image_height` 填写插图的原始像素尺寸，避免加载图片时页面位置跳动。
+- `assets/js/home.js` 控制导航高亮和插图浏览。点击插图后可再次点按放大，左右方向键按论文列表顺序切换，Esc 返回列表。禁用 JavaScript 时仍能查看全部精选论文、正文和链接。
 - `_data/news.yml`：News，按时间倒序；日期用引号包裹。首页显示最新 5 条，其余可展开。
 - `_data/activities.yml`：报告、委员会、组织活动及审稿记录。
 - `assets/css/home.css` 控制排版、响应式布局和深浅主题。浅色页面采用暖白底色 `#FBFAF6`、松绿标题 `#143F35`、深绿链接 `#126853` 和赭红强调色 `#AB4535`。
@@ -33,11 +35,12 @@ bundle exec jekyll serve
   conference_short: CVPR
   conference: IEEE/CVF Conference on Computer Vision and Pattern Recognition
   year: 2027
-  topic: rendering
   selected: true
   pdf: https://example.com/paper.pdf
   page: https://example.com/project/
   image: /assets/img/teaser.png
+  image_width: 1600
+  image_height: 900
 ```
 
 ## 访客统计

@@ -2,11 +2,10 @@
 layout: homepage
 ---
 
-<section class="profile" id="about" aria-labelledby="profile-title">
-  <div class="profile-intro">
-    <img class="portrait" src="{{ site.avatar | relative_url }}" alt="{{ site.title }}" width="2540" height="3265" fetchpriority="high">
+<div class="front" id="bio">
+  <section class="cover" id="about" aria-labelledby="profile-title">
     <div class="profile-copy">
-      <h1 id="profile-title">{{ site.title }}</h1>
+      <h1 id="profile-title">{{ site.title | split: " " | first }} <i>{{ site.title | split: " " | last }}</i></h1>
       <div class="profile-links">
         <a href="mailto:{{ site.email }}">
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email
@@ -26,18 +25,27 @@ layout: homepage
       <img src="{{ '/assets/img/monet-impression-sunrise.jpg' | relative_url }}" alt="A red sun reflected in the water beside boats in Le Havre harbour" width="1455" height="1098">
       <figcaption><a href="https://www.marmottan.fr/notice/4014/">Claude Monet, <cite lang="fr">Impression, soleil levant</cite>, 1872</a></figcaption>
     </figure>
-  </div>
-  <div class="bio" id="bio" aria-labelledby="bio-title">
-    <div class="section-heading"><h2 id="bio-title">Bio</h2></div>
-    <div class="bio-copy">
-      <p>I am a researcher working on neural rendering, 3D reconstruction, and computational photography. I received my Ph.D. from the Max Planck Institute for Informatics, advised by <a href="https://people.mpi-inf.mpg.de/~karol/">Prof. Karol Myszkowski</a> and <a href="https://people.mpi-inf.mpg.de/~hpseidel/">Prof. Hans-Peter Seidel</a>. I also worked closely with <a href="https://ana-serrano.github.io/">Prof. Ana Serrano</a> and <a href="https://people.mpi-inf.mpg.de/~tleimkue/">Prof. Thomas Leimkühler</a>. My Ph.D. thesis received an <a class="award" href="https://www.eg.org/wp/eurographics-awards-programme/phd-award/#:~:text=Chao%20Wang">Honorable Mention for the Eurographics PhD Award 2026</a>.</p>
-      <p>I received my M.S. in Computer Engineering from Peking University in 2020, advised by <a href="https://www.ece.pku.edu.cn/info/1046/2147.htm">Prof. Ronggang Wang</a>, and my B.S. in Information Engineering from the University of Electronic Science and Technology of China in 2017.</p>
-      <p>I was a Research Scientist Intern at Adobe’s Next Cam Lab, working with <a href="https://graphics.stanford.edu/~levoy/">Prof. Marc Levoy</a> and <a href="https://ceciliavision.github.io/">Dr. Cecilia Zhang</a>. Previously, I interned as an Algorithm Research Scientist at Tencent Robotics X Lab, mentored by <a href="https://ygling2008.github.io/">Dr. Yonggen Ling</a>, and was a research assistant at the <a href="https://ucalgary.ca/labs/spatial-intelligence/home">Spatial Intelligence Lab, University of Calgary</a>, advised by <a href="https://profiles.ucalgary.ca/ruisheng-wang">Prof. Ruisheng Wang</a>.</p>
-    </div>
-  </div>
-</section>
+  </section>
 
-{% include news.html %}
-{% include publications.md %}
-{% include activities.html %}
-{% include visitors.html %}
+  <div class="introduction">
+    <section class="bio" aria-label="Bio">
+      <div class="opening">
+        <img class="portrait" src="{{ site.avatar | relative_url }}" alt="{{ site.title }}" width="2540" height="3265" fetchpriority="high">
+        <p>My research focuses on <i>neural rendering</i> and <i>spatial intelligence</i>.</p>
+      </div>
+      <div class="bio-copy">
+        <p>I received my Ph.D. from the Max Planck Institute for Informatics, advised by <a href="https://people.mpi-inf.mpg.de/~karol/">Prof. Karol Myszkowski</a> and <a href="https://people.mpi-inf.mpg.de/~hpseidel/">Prof. Hans-Peter Seidel</a>. I also worked closely with <a href="https://ana-serrano.github.io/">Prof. Ana Serrano</a> and <a href="https://people.mpi-inf.mpg.de/~tleimkue/">Prof. Thomas Leimkühler</a>. My Ph.D. thesis received an <a class="award" href="https://www.eg.org/wp/eurographics-awards-programme/phd-award/#:~:text=Chao%20Wang">Honorable Mention for the Eurographics PhD Award 2026</a>.</p>
+        <p>I received my M.S. in Computer Engineering from Peking University in 2020, advised by <a href="https://www.ece.pku.edu.cn/info/1046/2147.htm">Prof. Ronggang Wang</a>, and my B.S. in Information Engineering from the University of Electronic Science and Technology of China in 2017.</p>
+        <p>I was a Research Scientist Intern at Adobe’s Next Cam Lab, working with <a href="https://graphics.stanford.edu/~levoy/">Prof. Marc Levoy</a> and <a href="https://ceciliavision.github.io/">Dr. Cecilia Zhang</a>. Previously, I interned as an Algorithm Research Scientist at Tencent Robotics X Lab, mentored by <a href="https://ygling2008.github.io/">Dr. Yonggen Ling</a>, and was a research assistant at the <a href="https://ucalgary.ca/labs/spatial-intelligence/home">Spatial Intelligence Lab, University of Calgary</a>, advised by <a href="https://profiles.ucalgary.ca/ruisheng-wang">Prof. Ruisheng Wang</a>.</p>
+      </div>
+    </section>
+    {% include news.html %}
+  </div>
+</div>
+
+<div class="catalogue">
+  {% include publications.md %}
+  {% include activities.html %}
+  {% include visitors.html %}
+  <a class="back-top" href="#bio">Back to top <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16V2m-6 6 6-6 6 6"/></svg></a>
+</div>

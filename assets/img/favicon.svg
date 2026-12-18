@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#28584F"/><text x="10" y="43" fill="#FAF8F3" font-family="Georgia,serif" font-size="35" font-weight="bold">cw</text><circle cx="52" cy="47" r="4" fill="#D78C7E"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .water { fill: #18604f }
+    @media (prefers-color-scheme: dark) { .water { fill: #99cbb7 } }
+  </style>
+  <path class="water" d="M1 36q11-4 27-2c-2 4-20 5-27 2m38-2q15-3 24 1c-5 2-18 3-24-1M12 46q8-4 14-2c-3 3-10 4-14 2m32-3q8-2 13 1-7 3-13-1"/>
+  <g fill="#d6573e">
+    <circle cx="34" cy="17" r="13"/>
+    <path d="M30 34q3-2 9 0l-8 3zm-5 7q8-5 19-2c-4 2-11 4-19 2m2 6 14-3q-1 4-14 3m3 6q5-5 10-2-4 3-10 2m0 5 8-2-4 4z"/>
+  </g>
+</svg>
